@@ -8,10 +8,6 @@ Presented at IEEE EMBC 2026, Toronto.
 
 **[Open the interactive guide](https://farizanai.github.io/conv-gru/)** to explore the task, the network, the training method and the results.
 
-> **For research only.** This is not a medical device and must not be used to choose an insulin dose or a meal.
-
-> **Status:** Code is being prepared for release. This page currently describes the method and results.
-
 ## What it does
 
 A forecasting model asks where glucose is heading. Conv-GRU works the other way: it starts from a glucose target and a forecasting horizon of 30 to 90 minutes, then recommends the amount that should get there.
