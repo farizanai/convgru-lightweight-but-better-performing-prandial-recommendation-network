@@ -76,7 +76,7 @@ Errors are the gap between the recommended amount and the amount the person reco
 
 As reported in the paper, on the OhioT1DM dataset, averaged over 10 training runs. Chained-LSTM and N-BEATS results come from earlier studies. OhioT1DM requires a data use agreement, so no participant data is included here.
 
-## code and collaboration
+## For code or collaboration
 
 Please send an email at fariza.eee17.buet@gmail.com
 
